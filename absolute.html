@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+            background-color: lightgray;
+        }
+        .absolute {
+            width: 300px;
+            height: 300px;
+            background-color: aqua;
+            border: 2px solid black;
+            position: ;
+            
+            /* absolute: Sai do fluxo padrão e permite mover o contêiner livremente em relação ao contêiner-pai */
+        }
+        .absolute2 {
+            width: 300px;
+            height: 300px;
+            background-color:aquamarine;
+            border: 2px solid black;
+            position: absolute;
+            top: ;
+        }
+        #pai {
+            width: 500px;
+            height: 500px;
+            border: 5px solid red;
+            position: relative;
+        }
+    </style>
+</head>
+<body>
+    <h1>Absolute</h1>
+    <div class="absolute"></div>
+    <hr>
+
+    <h1>Absolute + Relative</h1>
+    <div id="pai">
+        <div class="absolute2"></div>
+    </div>
+</body>
+</html>
